@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "name": "AI Manual Assistant",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define=GOOGLE_GENAI_MODEL=gemini-3.6-flash",
+        "--dart-define=GOOGLE_GENAI_API_KEY=YOUR_GEMINI_API_KEY_HERE"
+      ]
+    }
+  ]
+}

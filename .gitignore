@@ -117,3 +117,48 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+
+# Local IDE and project metadata
+.idea/
+*.iml
+.metadata
+
+# Local slide-rendering and browser-profile artifacts
+**/.edge-profile-*/
+**/.chrome-render-profile*/
+**/.render-check-*/
+**/.frontend-slides/
+docs/slides/backup/
+
+# Local planning, lecture, and slide documents
+/docs/
+# Widget Preview related
+.widget_preview/
+
+# Local IDE/editor settings
+.vscode/*
+!.vscode/
+!.vscode/launch.json
+*.code-workspace
+
+# Local secrets and signing files
+.env
+.env.*
+!.env.example
+**/local.properties
+**/key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+google-services.json
+GoogleService-Info.plist
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Keep application dependency metadata and the Gradle wrapper available
+!pubspec.lock
+!android/gradle/wrapper/gradle-wrapper.jar
